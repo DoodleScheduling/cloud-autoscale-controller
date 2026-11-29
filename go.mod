@@ -14,8 +14,8 @@ require (
 	github.com/spf13/pflag v1.1.0
 	go.mongodb.org/atlas v0.38.0
 	golang.org/x/oauth2 v0.38.0
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.2
 	sigs.k8s.io/controller-runtime v0.25.3
 )
