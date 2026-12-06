@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/service/rds v1.135.1
+	github.com/aws/aws-sdk-go-v2/service/rds v1.136.0
 	github.com/doodlescheduling/neo4j-aura-controller v0.1.0
 	github.com/fluxcd/pkg/runtime v0.124.0
 	github.com/go-logr/logr v1.4.4
