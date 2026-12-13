@@ -19,8 +19,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28 h1:Bqcy3m
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28/go.mod h1:buocnz+pLwGovtCwIB8EMt8Rw1InFc7eyl9XlcYN+po=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16 h1:x0qO3JZt4/+vpTkPmiJb9QF9ObbZI2HqERz/ICq+MD8=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16/go.mod h1:8lRrVGhop7/iHvI4dXzEbar88aruEv1dMSdzoC+noQ0=
-github.com/aws/aws-sdk-go-v2/service/rds v1.136.1 h1:ctpkFNVF3ANFNgF/Yu5Y/9IsaezxpesrMMq2HaQGKLY=
-github.com/aws/aws-sdk-go-v2/service/rds v1.136.1/go.mod h1:eejdVlkbs2ib9WYbCMZnJ7TlJqU74e2c3F7gHAxdebU=
+github.com/aws/aws-sdk-go-v2/service/rds v1.137.0 h1:uZ7VfwAdeVSBUQDXwJLTHeM//sv/tIAsXSowUXLbMeU=
+github.com/aws/aws-sdk-go-v2/service/rds v1.137.0/go.mod h1:eejdVlkbs2ib9WYbCMZnJ7TlJqU74e2c3F7gHAxdebU=
 github.com/aws/smithy-go v1.29.0 h1:Ab/tU0YZ/n8dgnbV9LOit9rB1HXhL8/yNVt4akZLasc=
 github.com/aws/smithy-go v1.29.0/go.mod h1:YE2RhdIuDbA5E5bTdciG9KrW3+TiEONeUWCqxX9i1Fc=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
